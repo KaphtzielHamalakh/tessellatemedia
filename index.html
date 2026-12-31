@@ -108,6 +108,19 @@ section{margin:42px 0}.row{margin-bottom:18px;padding-bottom:10px;gap:10px}.row 
 .deck a{text-decoration:underline}
 @media(max-width:760px){#listen .deck{grid-template-columns:1fr;padding:20px 14px}.deck .cut+.cut{padding-top:22px;border-top:1px solid #ffffff45}.deck h3{font-size:1.6rem}.deck p[lang]{margin-bottom:12px}}
 </style>
+<style>
+.hh-shelf{border-top:1px solid var(--rule);margin-top:36px;padding-top:22px}
+.hh-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px}
+.hh-heading h3{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.1;margin:6px 0}
+.hh-heading .blurb{max-width:70ch}
+.hh-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.hh-grid a{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.hh-grid img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;filter:drop-shadow(3px 5px 3px #31261b28);margin-bottom:15px}
+.hh-grid h4{font:normal clamp(1.2rem,2vw,1.6rem)/1.15 Georgia,serif;letter-spacing:-.025em;margin:0 0 6px}
+.hh-grid a:hover h4{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.hh-grid .text{margin-top:auto}
+@media(max-width:720px){.hh-heading{align-items:flex-start;flex-direction:column;gap:3px}.hh-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.hh-grid img{margin-bottom:10px}}
+</style>
 </head>
 <body id="top">
 <div class="wrap">
@@ -144,6 +157,18 @@ section{margin:42px 0}.row{margin-bottom:18px;padding-bottom:10px;gap:10px}.row 
     <a href="https://tessellatepress.com/books/the-receiver-species.html"><img class="mercer-cover" src="mercer-receiver-species.jpg" width="700" height="1081" alt="" loading="lazy"><p class="label">Novel</p><h4>The Receiver Species</h4><p class="blurb">An astronomer intercepts a record of worlds that no longer exist.</p><span class="text">Book details ↗</span></a>
     <a href="https://tessellatepress.com/books/the-only-living-boy-in-new-york.html"><img class="mercer-cover" src="mercer-only-living-boy.jpg" width="700" height="1081" alt="" loading="lazy"><p class="label">Novel</p><h4>The Only Living Boy in New York</h4><p class="blurb">A radio host keeps broadcasting from an abandoned Manhattan.</p><span class="text">Book details ↗</span></a>
   </div>
+</div>
+
+
+<div class="hh-shelf" id="harlem-heroes">
+<div class="hh-heading"><div><p class="label">Tessellate Comics · Eli Mercer</p><h3>The Harlem Heroes universe</h3><p class="blurb">Five connected comic series, from Harlem and the Bronx to the hidden corners of Manhattan. Read the first issue of each series free.</p></div><a class="text" href="https://tessellatepress.com/comics.html">Explore all comics ↗</a></div>
+<div class="hh-grid">
+<a href="https://tessellatepress.com/freecomicreader/?issue=black-mask-1"><img src="hh-black-mask.jpg" alt="The Black Mask #1: Born in the Fire" width="700" height="1050" loading="lazy"><h4>The Black Mask</h4><span class="text">Read issue #1 ↗</span></a>
+<a href="https://tessellatepress.com/freecomicreader/?issue=the-multitude-1"><img src="hh-multitude.jpg" alt="The Multitude #1: Culture" width="700" height="1050" loading="lazy"><h4>The Multitude</h4><span class="text">Read issue #1 ↗</span></a>
+<a href="https://tessellatepress.com/freecomicreader/?issue=cipher-1"><img src="hh-cipher.jpg" alt="Cipher #1: Weights" width="700" height="1050" loading="lazy"><h4>Cipher</h4><span class="text">Read issue #1 ↗</span></a>
+<a href="https://tessellatepress.com/freecomicreader/?issue=the-kabbalist-1"><img src="hh-kabbalist.jpg" alt="The Kabbalist #1: The Wrong Book" width="748" height="1100" loading="lazy"><h4>The Kabbalist</h4><span class="text">Read issue #1 ↗</span></a>
+<a href="https://tessellatepress.com/freecomicreader/?issue=harlem-heroes-1"><img src="hh-harlem-heroes.jpg" alt="Harlem Heroes #1: The List" width="727" height="1100" loading="lazy"><h4>Harlem Heroes</h4><span class="text">Read issue #1 ↗</span></a>
+</div>
 </div>
 
 </section>
