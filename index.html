@@ -98,6 +98,16 @@ section{margin:42px 0}.row{margin-bottom:18px;padding-bottom:10px;gap:10px}.row 
 .mercer-shelf .mercer-books .text{margin-top:auto}
 @media(max-width:720px){.mercer-shelf .mercer-heading{align-items:flex-start;flex-direction:column;gap:3px}.mercer-shelf .mercer-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}.mercer-shelf .mercer-cover{margin-bottom:10px}}
 </style>
+<style>
+#listen .deck{background:#172e2e;color:#fff6e5;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:clamp(20px,3.2vw,42px);gap:clamp(22px,4vw,62px);margin-bottom:38px;border-top:4px solid #bc623b}
+.deck .cut{min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.deck .label{color:#efba80;display:flex;align-items:center;gap:1em}
+.deck h3{margin:14px 0 8px;line-height:1.15}
+.deck p[lang]{color:#d5e2d8;font-size:.94rem;margin-bottom:20px;letter-spacing:.1em}
+.deck audio{margin-top:auto;display:block;width:100%;min-width:0;accent-color:#fdcc8c;color-scheme:dark}
+.deck a{text-decoration:underline}
+@media(max-width:760px){#listen .deck{grid-template-columns:1fr;padding:20px 14px}.deck .cut+.cut{padding-top:22px;border-top:1px solid #ffffff45}.deck h3{font-size:1.6rem}.deck p[lang]{margin-bottom:12px}}
+</style>
 </head>
 <body id="top">
 <div class="wrap">
@@ -112,7 +122,7 @@ section{margin:42px 0}.row{margin-bottom:18px;padding-bottom:10px;gap:10px}.row 
 <p class="label">Featured project</p>
 <h1>Kaijin Haru</h1>
 <p>At 04:57, three pulses rise from the depths. Follow Haru’s story through a graphic novel and a hip-hop record.</p>
-<div class="actions"><a class="button" href="https://www.kaijinharu.com/#kh-book">See the book ↗</a><a class="text" href="https://www.kaijinharu.com/#kh-listen">Hear a preview ↗</a></div>
+<div class="actions"><a class="button" href="https://www.kaijinharu.com/#kh-book">See the book ↗</a><a class="text" href="#listen">Listen here ↓</a></div>
 </div>
 <img src="haru.webp" width="750" height="500" fetchpriority="high" alt="An archive folder stamped with Japanese lettering and a drawing of Haru">
 </div>
@@ -156,6 +166,18 @@ section{margin:42px 0}.row{margin-bottom:18px;padding-bottom:10px;gap:10px}.row 
 </div><div class="more"><a class="text" href="https://kaphtziel.com/apps/">Browse all Kaphtziel apps &amp; browser games ↗</a></div></section>
 <section id="listen">
 <div class="row"><p class="label">04</p><h2>Listen</h2><p>Records by Kaijin Haru</p></div>
+<div class="deck" role="group" aria-label="Songs from Kaijin Haru no Kiroku">
+<div class="cut"><p class="label">Track 01 · 3:02</p><h3>The Omen from the Sea</h3><p lang="ja">海より来た兆し</p>
+<audio aria-label="The Omen from the Sea by Kaijin Haru" controls preload="metadata" src="omen.m4a"><a href="omen.m4a">Listen to The Omen from the Sea</a></audio></div>
+<div class="cut"><p class="label">Track 08 · 1:49</p><h3>Spring Does Not End</h3><p lang="ja">春は終わらない</p>
+<audio aria-label="Spring Does Not End by Kaijin Haru" controls preload="metadata" src="spring.m4a"><a href="spring.m4a">Listen to Spring Does Not End</a></audio></div>
+</div>
+<script>
+const tracks = document.querySelectorAll('.deck audio');
+for (const track of tracks) track.addEventListener('play', () => {
+  for (const other of tracks) if (other !== track) other.pause();
+});
+</script>
 <div class="grid music">
 <article class="album"><img src="kiroku.webp" width="300" height="300" loading="lazy" alt=""><div><h3>Kaijin Haru no Kiroku</h3><a href="https://open.spotify.com/album/41ek5XLYg0b0UAIoPAH41z" aria-label="Kaijin Haru no Kiroku on Spotify">Spotify</a><a href="https://music.apple.com/us/album/1874536535" aria-label="Kaijin Haru no Kiroku on Apple Music">Apple Music</a></div></article>
 <article class="album"><img src="milarepa.webp" width="300" height="300" loading="lazy" alt=""><div><h3>The Life of Milarepa</h3><a href="https://open.spotify.com/album/46IHG5XJ6vxKR8V8W9F8KU" aria-label="The Life of Milarepa on Spotify">Spotify</a><a href="https://music.apple.com/us/album/1875393337" aria-label="The Life of Milarepa on Apple Music">Apple Music</a></div></article>
